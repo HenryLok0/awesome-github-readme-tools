@@ -78,6 +78,7 @@
 ## Profile Generators
 
 - [GitHub Profile README Generator](https://rahuldkjain.github.io/gh-profile-readme-generator/) - Generate GitHub profile README easily
+- [GitSkins](https://www.gitskins.com) - Build a GitHub profile README from your real repositories and stats, with ready-made templates and one-click publish to your profile.
 - [GPRM](https://gprm.itsvg.in/) - GitHub Profile README Maker
 - [Profile README Generator](https://profile-readme-generator.com/) - Create your profile README in a few clicks
 - [README.md Generator](https://arturssmirnovs.github.io/github-profile-readme-generator/) - Simple GitHub profile README generator
