@@ -181,6 +181,7 @@
 - [Animated Text](https://github.com/DenverCoder1/readme-typing-svg) - Create animated typing text for your README
 - [ASCII Art Generator](https://github.com/sepandhaghighi/art) - Generate ASCII art for your README
 - [Matrix Rain](https://github.com/nwtgck/gh-card) - Matrix-style animation for your profile
+- [wirepulse](https://github.com/Rynia/wirepulse) - Zero-dependency Diagram-as-Code compiler, MCP server, and web studio for pure zero-JS animated architecture SVGs in GitHub READMEs
 
 ## Contributing
 
