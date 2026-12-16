@@ -114,6 +114,7 @@
 - [Profile Summary For GitHub](https://github.com/tipsy/profile-summary-for-github) - Tool for visualizing GitHub profiles
 - [GitHub Wrapped](https://github.com/neat-run/wrapped) - Discover your GitHub story
 - [Git Inspector](https://github.com/ejwa/gitinspector) - Statistical analysis tool for git repositories
+- [Traffic Dashboard](https://github.com/uniqueopensource/traffic-dashboard) - Archives daily GitHub repository views and clones and generates an SVG dashboard for a README.
 
 ## Social Media Integration
 
