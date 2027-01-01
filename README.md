@@ -146,6 +146,7 @@
 - [Meme Generator](https://github.com/techytushar/random-memer) - Add random programming memes to your profile
 - [GitHub Readme Zodiac](https://github.com/seuthootDev/github-readme-zodiac) - Generate zodiac-themed SVG profile cards from your GitHub activity.
 - [GitHub Readme Chinese Zodiac](https://github.com/seuthootDev/github-readme-chinese-zodiac) - Generate Asian zodiac (十二生肖) SVG profile cards from your GitHub activity.
+- [Widgetbee](https://github.com/TheDanniCraft/widgetbee) - SVG widgets with more than 70 themes, for example profile views, languages, star history, repository banners and the newest posts of your blog.
 
 ## CLI Tools
 
